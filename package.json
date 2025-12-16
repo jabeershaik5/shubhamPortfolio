@@ -1,0 +1,16 @@
+{
+  "name": "portfoliov1",
+  "version": "1.0.0",
+  "description": "Shubham portfolio",
+  "license": "ISC",
+  "author": "Jabeer Shaik",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run dev",
+    "watch-sass":"sass --watch ./src/scss/main.scss:./public/css/main.css"
+  },
+  "devDependencies": {
+    "sass": "^1.97.0"
+  }
+}

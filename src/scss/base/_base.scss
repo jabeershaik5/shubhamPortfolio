@@ -1,0 +1,33 @@
+//import abstracts here
+
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+}
+html{
+    font-size: 49.5%;
+}
+body{
+    box-sizing: border-box;
+    line-height: 1.7;
+    font-size: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:$color-primary-black;
+}
+a{
+    color:inherit;
+    text-decoration: none;
+}
+img{
+    height:100%;
+    width:100%;
+    object-fit: cover;
+}
+.section{
+    height:auto;
+    width:100%;
+}
