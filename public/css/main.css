@@ -1,3 +1,19 @@
+.color1 {
+  background-color: rgb(190, 72, 72);
+}
+
+.color2 {
+  background-color: rgb(61, 123, 61);
+}
+
+.color3 {
+  background-color: rgb(210, 210, 95);
+}
+
+.shadow {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2), 0 5px 10px rgba(0, 0, 0, 0.1), inset 0 1px 1px rgba(255, 255, 255, 0.2);
+}
+
 *,
 *::before,
 *::after {
@@ -17,6 +33,8 @@ body {
   font-size: 2rem;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   color: rgb(91, 88, 88);
+  max-width: 100vw;
+  overflow-x: hidden;
 }
 
 a {
@@ -31,13 +49,15 @@ img {
 }
 
 .section {
-  height: auto;
-  width: 100%;
+  height: calc(100vh - 7rem);
+  max-width: 100%;
+  background-color: blue;
 }
 
 .header {
   height: 7rem;
   width: 100vw;
+  overflow: hidden;
   background-color: #f3f1e5;
 }
 .header_nav {
@@ -85,13 +105,113 @@ img {
   justify-content: center;
   margin-left: 1.5rem;
   cursor: pointer;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25), 0 8px 16px rgba(0, 0, 0, 0.18), inset 0 2px 3px rgba(255, 255, 255, 0.5);
+}
+.header_nav_cont a {
+  height: 100%;
+  width: 100%;
+  background-color: red;
 }
 .header_nav_cont-svg1 {
   height: 50%;
   width: 50%;
   color: #3E8076;
   stroke-width: 0.3rem;
+}
+
+.hero {
+  background-color: #f3f1e5;
+}
+
+.services {
+  background-color: white;
+  height: 50rem;
+  display: flex;
+}
+.services_container {
+  height: 100%;
+  width: 50%;
+}
+.services_list {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.services_list-item {
+  background-color: white;
+  margin: 2rem 0;
+  height: 10rem;
+  width: 40rem;
+  border-radius: 1rem;
+  display: flex;
+}
+.services_list-item-logo_container {
+  height: 100%;
+  width: 30%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.services_list-item-logo {
+  height: 65%;
+  width: 55%;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.services_list-item-logo_svg {
+  color: white;
+  height: 50%;
+  width: 50%;
+}
+.services_list-item-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.services_list-item_title {
+  font-weight: 500;
+  color: black;
+  color: black;
+}
+.services_list-item_desc {
+  font-size: 1.6rem;
+  color: black;
+}
+.services_desc {
+  width: 50%;
+  padding-top: 8rem;
+}
+.services_desc_title {
+  font-size: 4.5rem;
+  color: black;
+  font-weight: 600;
+}
+.services_desc_content {
+  height: 40%;
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  font-size: 1.7rem;
+}
+.services_desc_nums {
+  display: flex;
+}
+.services_desc_nums_count {
+  font-size: 3.5rem;
+  font-weight: 500;
+  color: black;
+}
+.services_desc_nums_prj {
+  font-size: 1.7rem;
+  color: black;
+}
+.services_desc_nums-two {
+  margin-left: 3rem;
 }
 
 .selected {
